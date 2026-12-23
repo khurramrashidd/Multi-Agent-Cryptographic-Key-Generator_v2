@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.firebase/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.*
+*-adminsdk-*.json
+out/
